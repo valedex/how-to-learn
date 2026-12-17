@@ -1,0 +1,12 @@
+.feynman {
+  position: relative;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  min-height: 890px;
+  padding-top: 100px;
+  background-color: #f2f2f2;
+  background-image: url(../../images/feynman.png);
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: 867px 637px;
+}

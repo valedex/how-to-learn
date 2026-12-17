@@ -1,0 +1,14 @@
+.resources__link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 270px;
+  height: 38px;
+  text-decoration: none;
+  -webkit-transition: opacity 0.3s ease;
+          transition: opacity 0.3s ease;
+}
+
+.resources__link:hover {
+  opacity: 0.6;
+}
